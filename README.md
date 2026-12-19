@@ -10,12 +10,12 @@
   <a href="https://aly3n.dev"><img src="https://img.shields.io/badge/aly3n.dev-1f6feb?style=flat-square" alt="aly3n.dev"></a>
   <a href="https://www.linkedin.com/in/aly-mohamadi/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://t.me/aly3n"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram"></a>
-  <a href="https://pypi.org/project/aipager/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-aipager.svg?v=6e652125" alt="aipager on PyPI"></a>
+  <a href="https://pypi.org/project/aipager/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-aipager.svg?v=e98b4186" alt="aipager on PyPI"></a>
 </p>
 
 <p align="center">
   <!--WEEK-->
-  <sub>Last 7 days: <strong>579</strong> contributions</sub>
+  <sub>Last 7 days: <strong>246</strong> contributions</sub>
   <!--/WEEK-->
 </p>
 
@@ -44,17 +44,17 @@ lending and protocol frontends.
 **[aipager](https://github.com/dev-aly3n/aipager)** · Python · MIT<br>
 Remote control for your AI coding agent over Telegram. Run Claude Code detached, then read output,
 send prompts and approve permissions from your phone. Ships to PyPI, Homebrew, Nix and Docker.<br>
-<a href="https://pypi.org/project/aipager/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-aipager.svg?v=6e652125" alt="aipager on PyPI"></a>
+<a href="https://pypi.org/project/aipager/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-aipager.svg?v=e98b4186" alt="aipager on PyPI"></a>
 <img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" alt="MIT license">
 <a href="https://aipager.run"><img src="https://img.shields.io/badge/aipager.run-000000?style=flat-square" alt="aipager.run"></a>
 <!--RELEASES-->
-<sub>Latest release <strong>v1.10.0</strong> on 14 Dec 2026 &#183; 87 releases so far</sub>
+<sub>Latest release <strong>v1.10.1</strong> on 17 Dec 2026 &#183; 88 releases so far</sub>
 <!--/RELEASES-->
 
 **[dtach-bin](https://github.com/dev-aly3n/dtach-bin)** · Python · GPL-2.0<br>
 The `dtach` binary packaged as platform-specific Python wheels, so `pip install` just works on
 Linux and macOS.<br>
-<a href="https://pypi.org/project/dtach-bin/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-dtach-bin.svg?v=f467962d" alt="dtach-bin on PyPI"></a>
+<a href="https://pypi.org/project/dtach-bin/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-dtach-bin.svg?v=c5d1b57d" alt="dtach-bin on PyPI"></a>
 
 ### Selected work
 
@@ -93,9 +93,9 @@ crowdlending protocol frontend on Arbitrum.
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-dark.svg?v=915a2d58">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-light.svg?v=915a2d58">
-    <img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-dark.svg?v=915a2d58" alt="28,868 contributions (all time, since 2015), 105 repositories (76 mine, 29 external), 11 organizations (contributed to), 90 stars (earned), 15.1k downloads (PyPI, all time).">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-dark.svg?v=f2d2f4ca">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-light.svg?v=f2d2f4ca">
+    <img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-dark.svg?v=f2d2f4ca" alt="28,953 contributions (all time, since 2015), 105 repositories (76 mine, 29 external), 11 organizations (contributed to), 90 stars (earned), 15.1k downloads (PyPI, all time).">
   </picture>
 </p>
 
