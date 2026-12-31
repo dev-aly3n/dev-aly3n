@@ -1,8 +1,8 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/hero-dark.svg?v=ceac7ea8">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/hero-light.svg?v=ceac7ea8">
-    <img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/hero-dark.svg?v=ceac7ea8" alt="Aly Mohamadi, CTO at a stealth startup. I build complete products, from the interface down to the infrastructure. Dubai, UAE. TypeScript, Python, Solidity. 10+ years shipping to production.">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/hero-dark.svg?v=788eb522">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/hero-light.svg?v=788eb522">
+    <img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/hero-dark.svg?v=788eb522" alt="Aly Mohamadi, CTO at a stealth startup in Dubai. Complete products, cross-chain DeFi, AI platforms, web, mobile and 3D.">
   </picture>
 </p>
 
@@ -32,31 +32,27 @@
 Building a new company from zero: the product, the systems under it, the infrastructure, and the
 team. More when it launches.
 
+### Selected projects
+
+<p align="center">
+  <a href="https://github.com/dev-aly3n/aipager"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-aipager-dark.svg?v=56fde6aa"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-aipager-light.svg?v=56fde6aa"><img width="400" src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-aipager-dark.svg?v=56fde6aa" alt="aipager: control Claude Code from your phone. Python, Telegram, MIT."></picture></a>
+  <a href="https://ilayer.io"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-ilayer-dark.svg?v=e51f5898"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-ilayer-light.svg?v=e51f5898"><img width="400" src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-ilayer-dark.svg?v=e51f5898" alt="iLayer: cross-chain swaps, solver to interface. Python, FastAPI, LayerZero."></picture></a>
+  <a href="https://xoul.ai"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-xoul-dark.svg?v=9876b8fc"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-xoul-light.svg?v=9876b8fc"><img width="400" src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-xoul-dark.svg?v=9876b8fc" alt="Xoul.ai: AI characters you can chat with and call. React Native, Socket.io, WebRTC."></picture></a>
+  <a href="https://kylix.finance"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-kylix-dark.svg?v=d1ff8d33"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-kylix-light.svg?v=d1ff8d33"><img width="400" src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-kylix-dark.svg?v=d1ff8d33" alt="Kylix Finance: cross-chain lending on Polkadot. TypeScript, Polkadot.js, R3F."></picture></a>
+  <a href="https://4pitch.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-4pitch-dark.svg?v=41a36a17"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-4pitch-light.svg?v=41a36a17"><img width="400" src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-4pitch-dark.svg?v=41a36a17" alt="4PITCH: pitch decks become living profiles. Product and technical direction."></picture></a>
+  <a href="https://www.spila.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-spila-dark.svg?v=e7b34071"><source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-spila-light.svg?v=e7b34071"><img width="400" src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/card-spila-dark.svg?v=e7b34071" alt="Spila: frontend teams for web3 products. DEX, lending, protocols."></picture></a>
+</p>
+
+<details>
+<summary><b>More about each project</b></summary>
+<br>
+
 **[4PITCH](https://4pitch.com)** · Product &amp; Technical Advisor · Feb 2025 to now<br>
 Helping shape a platform that turns static pitch decks into living startup profiles.
 
 **[Spila](https://www.spila.dev)** · Co-founder · 2020 to now<br>
 Frontend and full-stack delivery for web3 teams. Led teams of 4 to 5 engineers across DEX,
 lending and protocol frontends.
-
-### Open source
-
-**[aipager](https://github.com/dev-aly3n/aipager)** · Python · MIT<br>
-Remote control for your AI coding agent over Telegram. Run Claude Code detached, then read output,
-send prompts and approve permissions from your phone. Ships to PyPI, Homebrew, Nix and Docker.<br>
-<a href="https://pypi.org/project/aipager/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-aipager.svg?v=ad89b454" alt="aipager on PyPI"></a>
-<img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" alt="MIT license">
-<a href="https://aipager.run"><img src="https://img.shields.io/badge/aipager.run-000000?style=flat-square" alt="aipager.run"></a>
-<!--RELEASES-->
-<sub>Latest release <strong>v1.10.12</strong> on 31 Dec 2026 &#183; 99 releases so far</sub>
-<!--/RELEASES-->
-
-**[dtach-bin](https://github.com/dev-aly3n/dtach-bin)** · Python · GPL-2.0<br>
-The `dtach` binary packaged as platform-specific Python wheels, so `pip install` just works on
-Linux and macOS.<br>
-<a href="https://pypi.org/project/dtach-bin/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-dtach-bin.svg?v=d20b507d" alt="dtach-bin on PyPI"></a>
-
-### Selected work
 
 **[iLayer](https://ilayer.io)** · Fullstack Engineer · Oct 2025 to Apr 2026<br>
 Intent-based cross-chain execution layer on LayerZero V2. I built both sides: the solver bot that
@@ -78,6 +74,25 @@ Led a five-person team delivering a fully on-chain orderbook DEX and a
 crowdlending protocol frontend on Arbitrum.
 
 <sub>Before 2020: JavaScript from 2019, and seven years of Joomla and WordPress platforms for clients before that.</sub>
+
+</details>
+
+### Open source
+
+**[aipager](https://github.com/dev-aly3n/aipager)** · Python · MIT<br>
+Remote control for your AI coding agent over Telegram. Run Claude Code detached, then read output,
+send prompts and approve permissions from your phone. Ships to PyPI, Homebrew, Nix and Docker.<br>
+<a href="https://pypi.org/project/aipager/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-aipager.svg?v=ad89b454" alt="aipager on PyPI"></a>
+<img src="https://img.shields.io/badge/license-MIT-black?style=flat-square" alt="MIT license">
+<a href="https://aipager.run"><img src="https://img.shields.io/badge/aipager.run-000000?style=flat-square" alt="aipager.run"></a>
+<!--RELEASES-->
+<sub>Latest release <strong>v1.10.12</strong> on 31 Dec 2026 &#183; 99 releases so far</sub>
+<!--/RELEASES-->
+
+**[dtach-bin](https://github.com/dev-aly3n/dtach-bin)** · Python · GPL-2.0<br>
+The `dtach` binary packaged as platform-specific Python wheels, so `pip install` just works on
+Linux and macOS.<br>
+<a href="https://pypi.org/project/dtach-bin/"><img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/badge-dtach-bin.svg?v=d20b507d" alt="dtach-bin on PyPI"></a>
 
 ### Stack
 

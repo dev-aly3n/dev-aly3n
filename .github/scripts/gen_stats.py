@@ -394,7 +394,8 @@ def _sync_readme(cells):
         return
     text = original = readme.read_text()
 
-    assets = ["hero", "stack", "stats"] + [f"badge-{p}" for p in PACKAGES]
+    assets = (["hero", "stack", "stats"] + [f"badge-{p}" for p in PACKAGES] +
+              sorted({p.stem.rsplit("-", 1)[0] for p in OUT.glob("card-*.svg")}))
     for asset in assets:
         blobs = b""
         for variant in ("dark", "light"):

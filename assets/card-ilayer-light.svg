@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 470" width="800" height="470" role="img" aria-label="iLayer. Cross-chain swaps, solver to interface. Python, FastAPI, LayerZero.">
+  <title>iLayer. Cross-chain swaps, solver to interface. Python, FastAPI, LayerZero.</title>
+  <style>
+    .lay{animation:lay 4s ease-in-out infinite} @keyframes lay{50%{transform:translateY(-7px)}}
+    .hit{transform-box:fill-box;transform-origin:center;animation:hit 4s infinite}
+    @keyframes hit{0%,78%{opacity:0;transform:scale(.3)}82%{opacity:.9}100%{opacity:0;transform:scale(1.5)}}
+    @media (prefers-reduced-motion:reduce){.lay,.hit{animation:none}.hit{opacity:0}}
+    @media (prefers-reduced-motion:reduce){.mv{display:none}}
+  </style>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#eaf1fd"/></linearGradient>
+    <radialGradient id="glow"><stop offset="0" stop-color="#8250df" stop-opacity="0.2"/><stop offset="1" stop-color="#8250df" stop-opacity="0"/></radialGradient>
+    <clipPath id="card"><rect width="800" height="470" rx="22"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="800" height="470" fill="url(#bg)"/>
+    <ellipse cx="400" cy="180" rx="400" ry="210" fill="url(#glow)"/><circle cx="41" cy="29" r="1.2" fill="#9db8e0" opacity="0.20"/><circle cx="324" cy="126" r="2.2" fill="#9db8e0" opacity="0.32"/><circle cx="607" cy="223" r="1.2" fill="#9db8e0" opacity="0.44"/><circle cx="90" cy="20" r="2.2" fill="#9db8e0" opacity="0.20"/><circle cx="373" cy="117" r="1.2" fill="#9db8e0" opacity="0.32"/><circle cx="656" cy="214" r="2.2" fill="#9db8e0" opacity="0.44"/><circle cx="139" cy="11" r="1.2" fill="#9db8e0" opacity="0.20"/><circle cx="422" cy="108" r="2.2" fill="#9db8e0" opacity="0.32"/><circle cx="705" cy="205" r="1.2" fill="#9db8e0" opacity="0.44"/><circle cx="188" cy="2" r="2.2" fill="#9db8e0" opacity="0.20"/><circle cx="471" cy="99" r="1.2" fill="#9db8e0" opacity="0.32"/><circle cx="754" cy="196" r="2.2" fill="#9db8e0" opacity="0.44"/><circle cx="237" cy="293" r="1.2" fill="#9db8e0" opacity="0.20"/><circle cx="520" cy="90" r="2.2" fill="#9db8e0" opacity="0.32"/><circle cx="3" cy="187" r="1.2" fill="#9db8e0" opacity="0.44"/><circle cx="286" cy="284" r="2.2" fill="#9db8e0" opacity="0.20"/><circle cx="569" cy="81" r="1.2" fill="#9db8e0" opacity="0.32"/><circle cx="52" cy="178" r="2.2" fill="#9db8e0" opacity="0.44"/><circle cx="335" cy="275" r="1.2" fill="#9db8e0" opacity="0.20"/><circle cx="618" cy="72" r="2.2" fill="#9db8e0" opacity="0.32"/><circle cx="101" cy="169" r="1.2" fill="#9db8e0" opacity="0.44"/><circle cx="384" cy="266" r="2.2" fill="#9db8e0" opacity="0.20"/>
+    <g opacity="1.0"><path d="M90 226L176 260V286L90 252Z" fill="#d3deef"/><path d="M262 226L176 260V286L262 252Z" fill="#d3deef"/><path d="M176 192L262 226L176 260L90 226Z" fill="#dfe8f7"/></g>
+    <path d="M176 208L222 226L176 244L130 226Z" fill="none" stroke="#0969da" stroke-width="3"/>
+    <g opacity="1.0"><path d="M538 226L624 260V286L538 252Z" fill="#d3deef"/><path d="M710 226L624 260V286L710 252Z" fill="#d3deef"/><path d="M624 192L710 226L624 260L538 226Z" fill="#dfe8f7"/></g>
+    <path d="M624 208L670 226L624 244L578 226Z" fill="none" stroke="#d6409f" stroke-width="3"/>
+    <ellipse class="hit" cx="624" cy="226" rx="70" ry="28" fill="none" stroke="#b7791f" stroke-width="4"/>
+    <g class="lay" style="animation-delay:-0.0s"><g opacity="0.92"><path d="M288 236L400 276V285L288 245Z" fill="#8250df"/><path d="M512 236L400 276V285L512 245Z" fill="#0969da"/><path d="M400 196L512 236L400 276L288 236Z" fill="#0969da"/></g></g><g class="lay" style="animation-delay:-0.5s"><g opacity="0.92"><path d="M288 194L400 234V243L288 203Z" fill="#8250df"/><path d="M512 194L400 234V243L512 203Z" fill="#0969da"/><path d="M400 154L512 194L400 234L288 194Z" fill="#8250df"/></g></g><g class="lay" style="animation-delay:-1.0s"><g opacity="0.92"><path d="M288 152L400 192V201L288 161Z" fill="#8250df"/><path d="M512 152L400 192V201L512 161Z" fill="#0969da"/><path d="M400 112L512 152L400 192L288 152Z" fill="#d6409f"/></g></g>
+    <path d="M176 186C240 60 330 70 400 150C470 230 560 60 624 186" fill="none" stroke="#b7791f" stroke-width="2.5" stroke-dasharray="3 10" stroke-linecap="round" opacity=".75"/>
+    <g class="mv"><circle r="22" fill="#b7791f" opacity=".22"/><circle r="13" fill="#b7791f"/><circle r="7" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+      <animateMotion dur="4s" repeatCount="indefinite" path="M176 186C240 60 330 70 400 150C470 230 560 60 624 186" calcMode="spline" keyPoints="0;0;1;1" keyTimes="0;.08;.78;1" keySplines="0 0 1 1;.4 0 .5 1;0 0 1 1"/></g>
+    <text x="34" y="42" font-size="19" font-weight="600" letter-spacing="1.5" fill="#8250df" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">FULLSTACK / 2025 - 2026</text>
+    <path d="M744 44L766 22M748 22H766V40" fill="none" stroke="#8250df" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="32" y="362" font-size="46" font-weight="800" letter-spacing="-1" fill="#0f1b33" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">iLayer</text>
+    <text x="34" y="401" font-size="27" fill="#51607c" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif">Cross-chain swaps, solver to interface</text>
+    <text x="34" y="440" font-size="22" fill="#8250df" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace">Python / FastAPI / LayerZero</text>
+  </g>
+  <rect x="1" y="1" width="798" height="468" rx="22" fill="none" stroke="#d3deef" stroke-width="2"/>
+</svg>
