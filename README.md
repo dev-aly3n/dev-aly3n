@@ -15,7 +15,7 @@
 
 <p align="center">
   <!--WEEK-->
-  <sub>Last 7 days: <strong>161</strong> contributions</sub>
+  <sub>Last 7 days: <strong>163</strong> contributions</sub>
   <!--/WEEK-->
 </p>
 
@@ -108,9 +108,9 @@ Linux and macOS.<br>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-dark.svg?v=308084be">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-light.svg?v=308084be">
-    <img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-dark.svg?v=308084be" alt="29,160 contributions (all time, since 2015), 105 repositories (76 mine, 29 external), 11 organizations (contributed to), 92 stars (earned), 16.3k downloads (PyPI, all time).">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-dark.svg?v=cb06b935">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-light.svg?v=cb06b935">
+    <img src="https://raw.githubusercontent.com/dev-aly3n/dev-aly3n/main/assets/stats-dark.svg?v=cb06b935" alt="29,162 contributions (all time, since 2015), 105 repositories (76 mine, 29 external), 11 organizations (contributed to), 92 stars (earned), 16.3k downloads (PyPI, all time).">
   </picture>
 </p>
 
