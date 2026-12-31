@@ -21,17 +21,18 @@ SANS = ("-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,"
         "'Helvetica Neue',Arial,sans-serif")
 MONO = "ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace"
 
-BLUE, PURPLE, PINK, GOLD, TEAL = "#58a6ff", "#a371f7", "#f778ba", "#f0b90b", "#39d0d8"
-
-DARK = dict(name="dark", bg1="#101a33", bg2="#090d18", stroke="#26324d", text="#f0f4ff",
-            muted="#9aa7c2", faint="#5b6885", panel="#131d36", panel2="#1d2947",
-            land="#7db8ff", star="#cfe0ff", glow=0.30, back=0.16,
-            blue=BLUE, purple=PURPLE, pink=PINK, gold=GOLD, teal=TEAL, green="#56d364")
-LIGHT = dict(name="light", bg1="#ffffff", bg2="#eaf1fd", stroke="#d3deef", text="#0f1b33",
-             muted="#51607c", faint="#93a1ba", panel="#ffffff", panel2="#dfe8f7",
-             land="#2f7fe0", star="#9db8e0", glow=0.20, back=0.16,
-             blue="#0969da", purple="#8250df", pink="#d6409f", gold="#b7791f",
-             teal="#0d8a8f", green="#1a7f37")
+# One family of colour on purpose: steel blue, silver and white. "blue" is the
+# only accent; the other names are its darker and lighter relatives.
+DARK = dict(name="dark", bg1="#111927", bg2="#0b0f16", stroke="#253044", text="#f1f5fa",
+            muted="#97a4b7", faint="#566276", panel="#151d2b", panel2="#212c3e",
+            land="#8fa9c9", star="#c3cfde", glow=0.13, back=0.16,
+            blue="#5f9be6", purple="#3c608f", pink="#9fb1c8", gold="#dde6f1",
+            teal="#7e93af", green="#3b78c4")
+LIGHT = dict(name="light", bg1="#ffffff", bg2="#eef2f7", stroke="#d3dbe6", text="#121b29",
+             muted="#54627a", faint="#97a4b7", panel="#ffffff", panel2="#dfe6ef",
+             land="#5d7ba3", star="#b4c1d3", glow=0.12, back=0.16,
+             blue="#1f62b5", purple="#3f5d85", pink="#8398b4", gold="#2b3c55",
+             teal="#5a6f8e", green="#2f73c4")
 
 # ------------------------------------------------------------------ header
 
@@ -66,7 +67,7 @@ def _globe(p):
     for i, (lat, lon) in enumerate(CITIES):
         la = math.radians(lat)
         r, y, d = GR * math.cos(la), -GR * math.sin(la), _phase(lon) * SPIN
-        c = p["gold"] if i == 0 else p["pink"]
+        c = p["gold"] if i == 0 else p["blue"]
         pins.append(f'<g class="pin" style="--r:{r:.1f}px" transform="translate(0 {y:.1f})">'
                     f'<g style="animation-delay:-{d:.1f}s"><circle r="10" fill="{c}" opacity=".25"/>'
                     f'<circle r="4.6" fill="{c}"/></g></g>')
@@ -116,11 +117,11 @@ def hero(p):
         # The first slide starts already visible, so a still render is never blank.
         delay = i * SLIDE_S - total - 0.4
         slides.append(f'<g class="slide{" first" if i == 0 else ""}" style="animation-delay:{delay:.1f}s">'
-                      f'<text x="70" y="292" font-size="42" font-weight="700" fill="{p["gold"]}" font-family="{SANS}">{head}</text>'
+                      f'<text x="70" y="292" font-size="42" font-weight="700" fill="{p["blue"]}" font-family="{SANS}">{head}</text>'
                       f'<text x="71" y="336" font-size="24" fill="{p["muted"]}" font-family="{MONO}">{sub}</text></g>')
         ticks.append(f'<rect x="{71 + i * 58}" y="386" width="44" height="4" rx="2" fill="{p["faint"]}" opacity=".45"/>'
                      f'<rect class="slide{" first" if i == 0 else ""}" style="animation-delay:{delay:.1f}s" '
-                     f'x="{71 + i * 58}" y="386" width="44" height="4" rx="2" fill="{p["gold"]}"/>')
+                     f'x="{71 + i * 58}" y="386" width="44" height="4" rx="2" fill="{p["blue"]}"/>')
     stars = "".join(
         f'<circle class="star" cx="{(i * 397 + 53) % 1200}" cy="{(i * 211 + 31) % 460}" r="{1 + i % 3 * .5}" '
         f'style="animation-delay:-{i * .7:.1f}s"/>' for i in range(34))
@@ -172,7 +173,7 @@ def hero(p):
       <g class="coin"><g><circle r="13" fill="{p["gold"]}" opacity=".25"/><circle r="7" fill="{p["gold"]}"/><animateMotion dur="9s" repeatCount="indefinite" path="{orbit}"/><animate attributeName="opacity" dur="9s" repeatCount="indefinite" values="0;1;1;0;0" keyTimes="0;.05;.45;.5;1"/></g></g>
     </g>
     <text x="71" y="98" font-size="21" font-weight="600" letter-spacing="3" fill="{p["teal"]}" font-family="{MONO}">DUBAI / CTO, STEALTH STARTUP</text>
-    <text x="66" y="198" font-size="88" font-weight="800" letter-spacing="-3" fill="{p["text"]}" font-family="{SANS}">Aly Mohamadi<tspan fill="{p["pink"]}">.</tspan></text>
+    <text x="66" y="198" font-size="88" font-weight="800" letter-spacing="-3" fill="{p["text"]}" font-family="{SANS}">Aly Mohamadi<tspan fill="{p["blue"]}">.</tspan></text>
     {"".join(slides)}
     {"".join(ticks)}
   </g>
@@ -196,7 +197,7 @@ def art_aipager(p, c):
     svg = f'''
     <rect x="106" y="82" width="286" height="196" rx="14" fill="{p["panel"]}" stroke="{p["stroke"]}" stroke-width="2"/>
     <path d="M106 114H392" stroke="{p["stroke"]}" stroke-width="2"/>
-    <circle cx="126" cy="98" r="5" fill="#ff5f57"/><circle cx="143" cy="98" r="5" fill="#febc2e"/><circle cx="160" cy="98" r="5" fill="#28c840"/>
+    <circle cx="126" cy="98" r="5" fill="{p["faint"]}"/><circle cx="143" cy="98" r="5" fill="{p["faint"]}"/><circle cx="160" cy="98" r="5" fill="{p["faint"]}"/>
     <g font-family="{MONO}" font-size="18">
       <text x="126" y="146" fill="{p["muted"]}"><tspan fill="{c}">&gt;</tspan> fix the tests</text>
       <text x="126" y="180" fill="{p["text"]}">Run <tspan fill="{p["gold"]}">npm test</tspan>?</text>
@@ -267,7 +268,7 @@ def art_xoul(p, c):
                      f'fill="url(#wave)" opacity="{1 - i * .08:.2f}" style="animation-delay:-{(i * .37) % 1.5:.2f}s"/>')
     svg = f'''
     <defs><linearGradient id="wave" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="{c}"/><stop offset="1" stop-color="{p["purple"]}"/></linearGradient>
-    <radialGradient id="orb" cx=".35" cy=".28" r=".85"><stop offset="0" stop-color="#d9fbff"/><stop offset=".35" stop-color="{c}"/><stop offset="1" stop-color="{p["purple"]}"/></radialGradient></defs>
+    <radialGradient id="orb" cx=".35" cy=".28" r=".85"><stop offset="0" stop-color="#f1f6fc"/><stop offset=".35" stop-color="{c}"/><stop offset="1" stop-color="{p["purple"]}"/></radialGradient></defs>
     <circle class="rg" cx="400" cy="180" r="104" fill="none" stroke="{c}" stroke-width="3"/>
     <circle class="rg" cx="400" cy="180" r="104" fill="none" stroke="{p["purple"]}" stroke-width="3" style="animation-delay:-1.8s"/>
     {bars}
@@ -362,13 +363,13 @@ CARDS = [
     ("aipager", "aipager", "CREATOR / OPEN SOURCE", "Control Claude Code from your phone",
      "Python / Telegram / MIT", "blue", art_aipager),
     ("ilayer", "iLayer", "FULLSTACK / 2025 - 2026", "Cross-chain swaps, solver to interface",
-     "Python / FastAPI / LayerZero", "purple", art_ilayer),
+     "Python / FastAPI / LayerZero", "blue", art_ilayer),
     ("xoul", "Xoul.ai", "WEB + MOBILE / 2024 - 2026", "AI characters you can chat with and call",
-     "React Native / Socket.io / WebRTC", "teal", art_xoul),
+     "React Native / Socket.io / WebRTC", "blue", art_xoul),
     ("kylix", "Kylix Finance", "FRONTEND / 2024 - 2025", "Cross-chain lending on Polkadot",
-     "TypeScript / Polkadot.js / R3F", "pink", art_kylix),
+     "TypeScript / Polkadot.js / R3F", "blue", art_kylix),
     ("4pitch", "4PITCH", "ADVISOR / 2025 - NOW", "Pitch decks become living profiles",
-     "Product / Technical direction", "gold", art_4pitch),
+     "Product / Technical direction", "blue", art_4pitch),
     ("spila", "Spila", "CO-FOUNDER / 2020 - NOW", "Frontend teams for web3 products",
      "DEX / Lending / Protocols", "blue", art_spila),
 ]
